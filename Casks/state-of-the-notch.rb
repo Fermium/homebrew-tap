@@ -1,6 +1,6 @@
 cask "state-of-the-notch" do
-  version "0.3.0"
-  sha256 "3d2fe6dc7ecbe0cedb3088847cacfc97e3331f5857e8473051a73d6069ca7d3e"
+  version "0.3.1"
+  sha256 "09f8bbe8e569a1d2097aa4c2eec3411cf4c30ca3f5a046a8acca0e9900fbab87"
 
   url "https://fermium.ltd.uk/apps/state-of-the-notch/releases/#{version}/StateOfTheNotch-#{version}.dmg"
   name "State of the Notch"
