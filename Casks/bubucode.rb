@@ -1,6 +1,6 @@
 cask "bubucode" do
-  version "0.1.5"
-  sha256 "6deab47fb318881089133943b619a6c6466588cfeed632770bd99b652f74ff42"
+  version "0.1.6"
+  sha256 "56b37829f4bc6f7d6fa60f5ac35cea1070ed0a38d485530883af484542206e8d"
 
   url "https://fermium.ltd.uk/apps/bubucode/releases/#{version}/BuBuCode-#{version}.dmg"
   name "BuBuCode"
