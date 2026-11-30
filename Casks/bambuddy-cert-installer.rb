@@ -1,6 +1,6 @@
 cask "bambuddy-cert-installer" do
-  version "0.2.0"
-  sha256 "150496305df2ae9713d777a827a451954ef60695a2684ce7251d752ad85a3632"
+  version "0.2.1"
+  sha256 "f05acfb4bce7dcdfe3b0de06aa6377b006a6d102e5ffc5a8b0c5fc34de693f3e"
 
   url "https://github.com/fermium/bambuddy-cert-installer/releases/download/v#{version}/BambuddyCertInstaller-#{version}.zip"
   name "Bambuddy Cert Installer"
