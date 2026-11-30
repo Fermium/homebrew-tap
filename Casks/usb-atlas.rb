@@ -1,6 +1,6 @@
 cask "usb-atlas" do
-  version "0.1.3"
-  sha256 "67f1f7e1c69bb526fb83ca0d545e5d0c1826c3067341f7de887d209376866d24"
+  version "0.2.0"
+  sha256 "d6f6b3658a3d75f63cc2469eb0eea32925711f0bdbad1b133886516ca1abddf8"
 
   url "https://fermium.ltd.uk/apps/usb-atlas/releases/#{version}/USBAtlas-#{version}.dmg"
   name "USB Atlas"
@@ -19,21 +19,8 @@ cask "usb-atlas" do
 
   app "USB Atlas.app"
 
-  # Not notarized yet: clear the quarantine flag so Gatekeeper lets the ad hoc signed app open.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/USB Atlas.app"],
-        writable_paths: ["USB Atlas.app"],
-        writable_base:  :appdir
-  end
-
   uninstall quit: "com.fermium.usbatlas"
 
   # Settings and the window frame are the only things it saves.
   zap trash: "~/Library/Preferences/com.fermium.usbatlas.plist"
-
-  caveats <<~EOS
-    USB Atlas isn't notarized by Apple yet. This cask removes the
-    quarantine flag after installing so the app opens normally.
-  EOS
 end
