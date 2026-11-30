@@ -1,6 +1,6 @@
 cask "usb-atlas" do
-  version "0.2.1"
-  sha256 "9d383d22a1c85b263006d30d8b150c58665873e365171cac114ea5109e002193"
+  version "0.2.2"
+  sha256 "ac9edaa885e9a3e72f54e08477075ba285e9652fe582e73a06c3bf949f72a249"
 
   url "https://fermium.ltd.uk/apps/usb-atlas/releases/#{version}/USBAtlas-#{version}.dmg"
   name "USB Atlas"
