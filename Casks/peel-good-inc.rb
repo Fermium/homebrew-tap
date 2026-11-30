@@ -1,6 +1,6 @@
 cask "peel-good-inc" do
-  version "0.8.0"
-  sha256 "60f8aaf3a4497b5cd2ed87c40d152c7108f3c715905df0278b94770e535f42a6"
+  version "0.8.1"
+  sha256 "cb2a68bb917545810e961848ae69225a5d56ac8bdd88bd363b649fcebc5d2162"
 
   url "https://fermium.ltd.uk/apps/peel-good-inc/releases/#{version}/PeelGoodInc-#{version}.dmg"
   name "Peel Good Inc."
