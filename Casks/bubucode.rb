@@ -1,6 +1,6 @@
 cask "bubucode" do
-  version "0.1.8"
-  sha256 "d840588f72a495517a42f913f3ba0a1188f0bf0aea9f506c0da889ab9b553de1"
+  version "0.2.0"
+  sha256 "8641dcf1a49a9fb7a95d95c47d1cfaebb074474e388c208a0d6a224591b5f4fc"
 
   url "https://fermium.ltd.uk/apps/bubucode/releases/#{version}/BuBuCode-#{version}.dmg"
   name "BuBuCode"
@@ -19,14 +19,6 @@ cask "bubucode" do
 
   app "BuBuCode.app"
 
-  # Not notarized yet: clear the quarantine flag so Gatekeeper lets the ad hoc signed app open.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/BuBuCode.app"],
-        writable_paths: ["BuBuCode.app"],
-        writable_base:  :appdir
-  end
-
   uninstall quit:       "com.fermium.bubucode",
             login_item: "BuBuCode"
 
@@ -35,9 +27,4 @@ cask "bubucode" do
     "~/Library/Caches/com.fermium.bubucode",
     "~/Library/Preferences/com.fermium.bubucode.plist",
   ]
-
-  caveats <<~EOS
-    BuBuCode isn't notarized by Apple yet. This cask removes the
-    quarantine flag after installing so the app opens normally.
-  EOS
 end
