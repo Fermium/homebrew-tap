@@ -1,6 +1,6 @@
 cask "peel-good-inc" do
-  version "0.7.3"
-  sha256 "2767ff268fa4c0b7f802188a761a015cfd5f8feb27406cdbe0e7d79dfacabb5d"
+  version "0.8.0"
+  sha256 "60f8aaf3a4497b5cd2ed87c40d152c7108f3c715905df0278b94770e535f42a6"
 
   url "https://fermium.ltd.uk/apps/peel-good-inc/releases/#{version}/PeelGoodInc-#{version}.dmg"
   name "Peel Good Inc."
@@ -25,14 +25,6 @@ cask "peel-good-inc" do
   zsh_completion "#{appdir}/Peel Good Inc.app/Contents/Resources/completions/_peelgood"
   fish_completion "#{appdir}/Peel Good Inc.app/Contents/Resources/completions/peelgood.fish"
 
-  # Not notarized yet: clear the quarantine flag so Gatekeeper lets the ad hoc signed app open.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Peel Good Inc.app"],
-        writable_paths: ["Peel Good Inc.app"],
-        writable_base:  :appdir
-  end
-
   # com.fermiumlabs.labelize and the Labelize folders: the old name, from before the rename.
   uninstall quit: [
     "com.fermium.peelgood",
@@ -53,9 +45,4 @@ cask "peel-good-inc" do
     "~/Library/Saved Application State/com.fermium.peelgood.savedState",
     "~/Library/Saved Application State/com.fermiumlabs.labelize.savedState", # old name
   ]
-
-  caveats <<~EOS
-    Peel Good Inc. isn't notarized by Apple yet. This cask removes the quarantine
-    flag after installing so the app opens normally.
-  EOS
 end
