@@ -1,6 +1,6 @@
 cask "fill-light" do
-  version "0.1.2"
-  sha256 "26ab3bf0908bbc343b7d25a1af222dff39ca7b1f260b4f5137117bf73c358772"
+  version "0.2.0"
+  sha256 "745974c3f347bc46226b0c1f48c701b396a9cd3561be604c844096ec7d0e32ee"
 
   url "https://fermium.ltd.uk/apps/fill-light/releases/#{version}/FillLight-#{version}.dmg"
   name "Fill Light"
@@ -20,14 +20,6 @@ cask "fill-light" do
 
   app "Fill Light.app"
 
-  # Not notarized yet: clear the quarantine flag so Gatekeeper lets the ad hoc signed app open.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Fill Light.app"],
-        writable_paths: ["Fill Light.app"],
-        writable_base:  :appdir
-  end
-
   uninstall quit:       "com.fermium.filllight",
             login_item: "Fill Light"
 
@@ -36,9 +28,4 @@ cask "fill-light" do
     "~/Library/Caches/com.fermium.filllight",
     "~/Library/Preferences/com.fermium.filllight.plist",
   ]
-
-  caveats <<~EOS
-    Fill Light isn't notarized by Apple yet. This cask removes the
-    quarantine flag after installing so the app opens normally.
-  EOS
 end
