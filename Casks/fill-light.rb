@@ -1,6 +1,6 @@
 cask "fill-light" do
-  version "0.3.0"
-  sha256 "118840d1f2ffd38139f3309e6562964da3e07f810df62248d802c2575332e93b"
+  version "0.3.1"
+  sha256 "ba0bb58838f7a15efde36f9e90cf23531f6a438fa520032c39db555fee6840a6"
 
   url "https://fermium.ltd.uk/apps/fill-light/releases/#{version}/FillLight-#{version}.dmg"
   name "Fill Light"
