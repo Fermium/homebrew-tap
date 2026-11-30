@@ -1,6 +1,6 @@
 cask "charlotte" do
-  version "0.1.0"
-  sha256 "ba1bbaf208ebe85626b40ab8982c46256c49ca46576fcb20b8631db9dadef2a5"
+  version "0.1.1"
+  sha256 "47652980f4c11e648f17a7ae40881b5ca919b0d18b465e1d2f95194c89e4fc00"
 
   url "https://fermium.ltd.uk/apps/charlotte/releases/#{version}/Charlotte-#{version}.dmg"
   name "Charlotte"
