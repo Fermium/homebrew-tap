@@ -1,6 +1,6 @@
 cask "state-of-the-notch" do
-  version "0.3.1"
-  sha256 "09f8bbe8e569a1d2097aa4c2eec3411cf4c30ca3f5a046a8acca0e9900fbab87"
+  version "0.4.1"
+  sha256 "7705c3b1f10ffff734e0fcf9a443698aaea7ed8d82516ee9dcd69ab245d77e8e"
 
   url "https://fermium.ltd.uk/apps/state-of-the-notch/releases/#{version}/StateOfTheNotch-#{version}.dmg"
   name "State of the Notch"
@@ -19,14 +19,6 @@ cask "state-of-the-notch" do
 
   app "State of the Notch.app"
 
-  # Not notarized yet: clear the quarantine flag so Gatekeeper lets the ad hoc signed app open.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/State of the Notch.app"],
-        writable_paths: ["State of the Notch.app"],
-        writable_base:  :appdir
-  end
-
   uninstall quit: "com.fermium.notchstats"
 
   # Settings are the only thing it saves. NotchStats is the folder older builds used.
@@ -34,9 +26,4 @@ cask "state-of-the-notch" do
     "~/Library/Application Support/NotchStats",
     "~/Library/Preferences/com.fermium.notchstats.plist",
   ]
-
-  caveats <<~EOS
-    State of the Notch isn't notarized by Apple yet. This cask removes the
-    quarantine flag after installing so the app opens normally.
-  EOS
 end
