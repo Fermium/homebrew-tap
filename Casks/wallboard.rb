@@ -1,6 +1,6 @@
 cask "wallboard" do
-  version "0.1.0"
-  sha256 "24d0fac96f591639aca7d9482bd0a23220c7ac3a8dd60d6852033c59eddad152"
+  version "0.1.1"
+  sha256 "6a5e06a0f63ebb209742fca627ad791516284dbc9cdcb32762fb4f92a833056d"
 
   url "https://fermium.ltd.uk/apps/wallboard/releases/#{version}/Wallboard-#{version}.dmg"
   name "Wallboard"
