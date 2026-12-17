@@ -3,8 +3,8 @@
 class Peelgood < Formula
   desc "Print any PDF, SVG or image as a thermal printer label (command-line)"
   homepage "https://github.com/fermium/peel-good-inc"
-  url "https://github.com/Fermium/peel-good-inc/archive/refs/tags/v0.9.2.tar.gz"
-  sha256 "88f092c5f0d574ef5fed2b03378f31685c121e1c107e0ac6f3caedc6441c2971"
+  url "https://github.com/Fermium/peel-good-inc/archive/refs/tags/v0.9.3.tar.gz"
+  sha256 "039d8416a9d285246c4f908f7c3d09007f8414e47738d9c0543f003819c4dcde"
   license "MIT"
 
   depends_on xcode: ["26.0", :build]
